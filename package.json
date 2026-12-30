@@ -1,0 +1,17 @@
+{
+  "name": "homecraft-tools",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "preview": "node server.mjs",
+    "clean": "rm -rf dist",
+    "lint": "node scripts/verify-site.mjs",
+    "test": "node scripts/test-calculators.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
